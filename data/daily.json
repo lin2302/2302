@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T03:23:07.522841+00:00",
+  "updated_at": "2026-12-01T10:01:22.064129+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 646.95,
+      "price": 690.46,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 424.54,
+      "price": 427.78,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 85.36,
+      "price": 89.83,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1110000.0,
+      "price": 1260000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 179100.0,
+      "price": 193200.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 316.96,
+      "price": 328.4,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 31.34,
+      "price": 33.27,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 94.24,
+      "price": 99.56,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 150.49,
+      "price": 152.55,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 353.34,
+      "price": 365.37,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 57.4,
+      "price": 59.2,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 274.96,
+      "price": 295.16,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
