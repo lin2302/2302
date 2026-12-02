@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:01:22.064129+00:00",
+  "updated_at": "2026-12-02T16:53:34.947765+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 690.46,
+      "price": 728.13,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 427.78,
+      "price": 458.5,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 89.83,
+      "price": 87.72,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1260000.0,
+      "price": 1291000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 193200.0,
+      "price": 195500.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 328.4,
+      "price": 351.835,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 33.27,
+      "price": 33.97,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 99.56,
+      "price": 119.045,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 152.55,
+      "price": 151.677,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 365.37,
+      "price": 370.395,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 59.2,
+      "price": 60.043,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 295.16,
+      "price": 293.17,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
