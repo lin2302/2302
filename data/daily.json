@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:53:34.947765+00:00",
+  "updated_at": "2026-12-03T21:02:14.426138+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 728.13,
+      "price": 761.1,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 458.5,
+      "price": 490.43,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 87.72,
+      "price": 101.12,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1291000.0,
+      "price": 1337000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 195500.0,
+      "price": 201000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 351.835,
+      "price": 376.09,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 33.97,
+      "price": 35.675,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 119.045,
+      "price": 128.03,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 151.677,
+      "price": 150.57,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 370.395,
+      "price": 375.74,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 60.043,
+      "price": 63.06,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 293.17,
+      "price": 291.71,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
