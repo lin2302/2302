@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:02:14.426138+00:00",
+  "updated_at": "2026-12-04T10:42:53.820725+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -34,25 +34,25 @@
       "marketState": null
     },
     "000660.KS": {
-      "price": 1337000.0,
+      "price": 1253000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 201000.0,
+      "price": 188800.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 376.09,
+      "price": 376.18,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 35.675,
+      "price": 35.69,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
@@ -70,7 +70,7 @@
       "marketState": null
     },
     "TSM": {
-      "price": 375.74,
+      "price": 376.05,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
