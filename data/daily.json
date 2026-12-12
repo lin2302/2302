@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:58:22.761522+00:00",
+  "updated_at": "2026-12-12T11:16:55.044741+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,19 +16,19 @@
   },
   "quotes": {
     "MU": {
-      "price": 709.77,
+      "price": 756.75,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 407.45,
+      "price": 420.28,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 85.43,
+      "price": 85.59,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
@@ -46,43 +46,43 @@
       "marketState": null
     },
     "DELL": {
-      "price": 329.99,
+      "price": 300.8,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 31.22,
+      "price": 31.2,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 100.69,
+      "price": 105.31,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 125.57,
+      "price": 127.53,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 324.26,
+      "price": 330.97,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 53.28,
+      "price": 54.65,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 271.98,
+      "price": 268.85,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
