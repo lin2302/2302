@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:32:26.611460+00:00",
+  "updated_at": "2026-12-17T01:50:37.576436+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 743.26,
+      "price": 801.79,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 415.79,
+      "price": 454.45,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 82.25,
+      "price": 92.01,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1176000.0,
+      "price": 1214000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 174000.0,
+      "price": 176700.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 298.3,
+      "price": 322.7,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 28.81,
+      "price": 31.12,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 108.97,
+      "price": 127.61,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 119.22,
+      "price": 123.28,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 317.41,
+      "price": 333.4,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 51.32,
+      "price": 53.65,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 262.57,
+      "price": 266.0,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
