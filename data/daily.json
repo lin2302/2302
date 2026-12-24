@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:30:38.014431+00:00",
+  "updated_at": "2026-12-24T01:37:16.674231+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 773.915,
+      "price": 771.03,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 475.64,
+      "price": 487.62,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 86.34,
+      "price": 87.315,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1196000.0,
+      "price": 1181000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 183000.0,
+      "price": 182800.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 348.72,
+      "price": 360.77,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 31.48,
+      "price": 31.45,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 127.89,
+      "price": 130.3,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 134.93,
+      "price": 140.81,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 347.09,
+      "price": 349.85,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 56.87,
+      "price": 58.0,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 289.92,
+      "price": 289.42,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
