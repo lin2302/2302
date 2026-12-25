@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:37:16.674231+00:00",
+  "updated_at": "2026-12-25T01:29:21.396315+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 771.03,
+      "price": 760.19,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 487.62,
+      "price": 481.1,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 87.315,
+      "price": 87.46,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1181000.0,
+      "price": 1178000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 182800.0,
+      "price": 183700.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 360.77,
+      "price": 369.71,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 31.45,
+      "price": 30.89,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 130.3,
+      "price": 131.31,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 140.81,
+      "price": 141.83,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 349.85,
+      "price": 348.11,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 58.0,
+      "price": 57.07,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 289.42,
+      "price": 292.91,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
