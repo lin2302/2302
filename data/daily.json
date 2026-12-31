@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:59:55.398132+00:00",
+  "updated_at": "2026-12-31T01:47:58.261468+00:00",
   "companies": {
     "MU": [],
     "AMD": [],
@@ -16,73 +16,73 @@
   },
   "quotes": {
     "MU": {
-      "price": 712.35,
+      "price": 698.22,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "AMD": {
-      "price": 476.95,
+      "price": 473.05,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "SNDK": {
-      "price": 86.52,
+      "price": 85.55,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "000660.KS": {
-      "price": 1123000.0,
+      "price": 1124000.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "005930.KS": {
-      "price": 176400.0,
+      "price": 176100.0,
       "changePercent": null,
       "currency": "KRW",
       "marketState": null
     },
     "DELL": {
-      "price": 357.18,
+      "price": 359.36,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "ASX": {
-      "price": 30.85,
+      "price": 30.63,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "CBRS": {
-      "price": 118.96,
+      "price": 114.18,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "NVDA": {
-      "price": 140.11,
+      "price": 136.67,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "TSM": {
-      "price": 342.59,
+      "price": 341.38,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "INTC": {
-      "price": 57.5,
+      "price": 56.57,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
     },
     "GOOGL": {
-      "price": 285.55,
+      "price": 282.05,
       "changePercent": null,
       "currency": "USD",
       "marketState": null
